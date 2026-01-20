@@ -9,14 +9,14 @@ This application demonstrates real-world backend development practices including
 
 ## 🛠️ Tech Stack
 
-* **Java 17**
+* **Java 11**
 * **Spring Boot**
 * **Spring Data JPA (Hibernate)**
 * **MySQL**
 * **Maven**
 * **Swagger / OpenAPI**
 * **Jakarta Validation**
-
+- **JUnit 5** – Unit testing framework
 ---
 
 ## 🧱 Project Architecture
@@ -85,24 +85,27 @@ http://localhost:8080/swagger-ui/index.html
 ## 🗄️ Database Configuration
 Configure MySQL in `application.properties`:
 ```properties
-spring.datasource.url=jdbc:mysql://localhost:3306/bankingdb
+spring.datasource.url=jdbc:mysql://localhost:3306/banking_app?useSSL=false&serverTimezone=UTC
 spring.datasource.username=root
-spring.datasource.password=your_password
+spring.datasource.password=Akshay@123
+spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+
 spring.jpa.hibernate.ddl-auto=update
 spring.jpa.show-sql=true
+spring.jpa.database-platform=org.hibernate.dialect.MySQL8Dialect
 ```
 ## ▶️ How to Run the Project
 
 1. Clone the repository
 
 ```bash
-git clone https://github.com/vaishnavi22k/spring-boot-banking-application.git
+git clone https://github.com/vaishnavi22k/Springboot-Banking-Application.git
 ```
 
 2. Navigate to project directory
 
 ```bash
-cd spring-boot-banking-application
+cd Springboot-Banking-Application
 ```
 
 3. Run the application
